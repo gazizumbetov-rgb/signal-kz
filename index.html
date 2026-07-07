@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIGNAL.KZ — Тарифы, услуги и прейскурант</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">SIGNAL<span class="logo-dot">.</span>KZ</a>
+    <nav class="main-nav">
+      <a href="#tariffs">Тарифы</a>
+      <a href="#pricelist">Прейскурант</a>
+      <a href="#trust">О сети</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a href="tel:+77000000000" class="header-phone">+7 700 000-00-00</a>
+      <a href="#request" class="btn btn-primary">Оставить заявку</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="net-canvas" class="net-canvas"></canvas>
+    <div class="container hero-inner">
+      <p class="eyebrow">Демонстрационный оператор связи</p>
+      <h1>Интернет, ТВ и связь<br> для дома и бизнеса — <span class="accent">по прозрачной цене</span></h1>
+      <p class="hero-sub">Выберите, кто вы — сравните тарифы и подключитесь без звонка в колл-центр.</p>
+
+      <div class="audience-switch" role="tablist" aria-label="Выбор аудитории">
+        <button class="audience-btn is-active" data-audience="person" role="tab" aria-selected="true">Физическое лицо</button>
+        <button class="audience-btn" data-audience="business" role="tab" aria-selected="false">Юридическое лицо</button>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#tariffs" class="btn btn-accent">Смотреть тарифы</a>
+        <a href="#pricelist" class="btn btn-ghost">Открыть прейскурант</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust" id="trust">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <span class="trust-num">1,2 млн+</span>
+        <span class="trust-label">абонентов по стране</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-num">99,9%</span>
+        <span class="trust-label">доступность сети</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-num">17</span>
+        <span class="trust-label">регионов покрытия</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-num">24/7</span>
+        <span class="trust-label">техническая поддержка</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TARIFFS -->
+  <section class="tariffs" id="tariffs">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Тарифы</p>
+        <h2>Выберите свой тариф</h2>
+        <div class="audience-switch audience-switch--sub" role="tablist" aria-label="Выбор аудитории">
+          <button class="audience-btn is-active" data-audience="person" role="tab" aria-selected="true">Физическое лицо</button>
+          <button class="audience-btn" data-audience="business" role="tab" aria-selected="false">Юридическое лицо</button>
+        </div>
+      </div>
+
+      <div class="tariff-grid" data-panel="person">
+        <article class="tariff-card">
+          <img src="images/icons/icon-home.svg" alt="" class="tariff-icon">
+          <h3>Старт</h3>
+          <p class="tariff-desc">Для несложных задач: соцсети, видео, работа из дома</p>
+          <div class="tariff-price"><span class="price-num">3 990</span> ₸/мес</div>
+          <ul class="tariff-specs">
+            <li>Скорость до 20 Мбит/с</li>
+            <li>Безлимитный трафик</li>
+            <li>Подключение за 2 дня</li>
+          </ul>
+          <button class="btn btn-outline tariff-select" data-tariff="Старт (физ.)">Подключить</button>
+        </article>
+
+        <article class="tariff-card is-popular">
+          <span class="popular-badge">Популярный</span>
+          <img src="images/icons/icon-family.svg" alt="" class="tariff-icon">
+          <h3>Семейный</h3>
+          <p class="tariff-desc">Интернет + ТВ для всей семьи, несколько устройств одновременно</p>
+          <div class="tariff-price"><span class="price-num">6 990</span> ₸/мес</div>
+          <ul class="tariff-specs">
+            <li>Скорость до 100 Мбит/с</li>
+            <li>ТВ-пакет — 120 каналов</li>
+            <li>Wi-Fi роутер в аренду включён</li>
+            <li>Подключение за 2 дня</li>
+          </ul>
+          <button class="btn btn-accent tariff-select" data-tariff="Семейный (физ.)">Подключить</button>
+        </article>
+
+        <article class="tariff-card">
+          <img src="images/icons/icon-rocket.svg" alt="" class="tariff-icon">
+          <h3>Максимум</h3>
+          <p class="tariff-desc">Игры, стриминг, умный дом — без ограничений по скорости</p>
+          <div class="tariff-price"><span class="price-num">9 990</span> ₸/мес</div>
+          <ul class="tariff-specs">
+            <li>Скорость до 300 Мбит/с</li>
+            <li>ТВ-пакет — 120 каналов</li>
+            <li>Статический IP включён</li>
+            <li>Подключение за 2 дня</li>
+          </ul>
+          <button class="btn btn-outline tariff-select" data-tariff="Максимум (физ.)">Подключить</button>
+        </article>
+      </div>
+
+      <div class="tariff-grid" data-panel="business" hidden>
+        <article class="tariff-card">
+          <img src="images/icons/icon-office.svg" alt="" class="tariff-icon">
+          <h3>Офис</h3>
+          <p class="tariff-desc">Для небольшого офиса и малого бизнеса</p>
+          <div class="tariff-price"><span class="price-num">14 990</span> ₸/мес</div>
+          <ul class="tariff-specs">
+            <li>Скорость до 50 Мбит/с</li>
+            <li>SLA 99,5%</li>
+            <li>Подключение за 5 дней</li>
+          </ul>
+          <button class="btn btn-outline tariff-select" data-tariff="Офис (юр.)">Подключить</button>
+        </article>
+
+        <article class="tariff-card is-popular">
+          <span class="popular-badge">Популярный</span>
+          <img src="images/icons/icon-corporate.svg" alt="" class="tariff-icon">
+          <h3>Корпоративный</h3>
+          <p class="tariff-desc">Для среднего бизнеса с несколькими филиалами</p>
+          <div class="tariff-price"><span class="price-num">34 990</span> ₸/мес</div>
+          <ul class="tariff-specs">
+            <li>Скорость до 200 Мбит/с</li>
+            <li>VPN между филиалами</li>
+            <li>Статический IP включён</li>
+            <li>SLA 99,9%</li>
+          </ul>
+          <button class="btn btn-accent tariff-select" data-tariff="Корпоративный (юр.)">Подключить</button>
+        </article>
+
+        <article class="tariff-card">
+          <img src="images/icons/icon-datacenter.svg" alt="" class="tariff-icon">
+          <h3>Дата-центр</h3>
+          <p class="tariff-desc">Выделенный канал, серверные мощности, индивидуальный SLA</p>
+          <div class="tariff-price"><span class="price-num">По запросу</span></div>
+          <ul class="tariff-specs">
+            <li>Выделенный канал связи</li>
+            <li>SLA до 99,99%</li>
+            <li>Персональный менеджер</li>
+          </ul>
+          <button class="btn btn-outline tariff-select" data-tariff="Дата-центр (юр.)">Связаться с продажами</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICE LIST -->
+  <section class="pricelist" id="pricelist">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Прейскурант</p>
+        <h2>Стоимость дополнительных услуг</h2>
+        <p class="section-sub">Точные цены без звонка в поддержку — актуально для физических и юридических лиц.</p>
+      </div>
+
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Услуга</th>
+            <th>Для кого</th>
+            <th>Стоимость</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Услуга">Аренда Wi-Fi роутера</td>
+            <td data-label="Для кого">Физ. / Юр. лицо</td>
+            <td data-label="Стоимость">990 ₸/мес</td>
+          </tr>
+          <tr>
+            <td data-label="Услуга">Покупка Wi-Fi роутера</td>
+            <td data-label="Для кого">Физ. / Юр. лицо</td>
+            <td data-label="Стоимость">24 990 ₸ разово</td>
+          </tr>
+          <tr>
+            <td data-label="Услуга">Статический IP-адрес</td>
+            <td data-label="Для кого">Физ. / Юр. лицо</td>
+            <td data-label="Стоимость">1 500 ₸/мес</td>
+          </tr>
+          <tr>
+            <td data-label="Услуга">Смена тарифного плана</td>
+            <td data-label="Для кого">Физ. / Юр. лицо</td>
+            <td data-label="Стоимость">Бесплатно</td>
+          </tr>
+          <tr>
+            <td data-label="Услуга">Подключение ТВ-приставки</td>
+            <td data-label="Для кого">Физ. лицо</td>
+            <td data-label="Стоимость">3 990 ₸ разово</td>
+          </tr>
+          <tr>
+            <td data-label="Услуга">Аренда ТВ-приставки</td>
+            <td data-label="Для кого">Физ. лицо</td>
+            <td data-label="Стоимость">790 ₸/мес</td>
+          </tr>
+          <tr>
+            <td data-label="Услуга">Выезд монтажника вне зоны покрытия</td>
+            <td data-label="Для кого">Физ. / Юр. лицо</td>
+            <td data-label="Стоимость">5 000 ₸</td>
+          </tr>
+          <tr>
+            <td data-label="Услуга">Приостановка услуги (отпуск)</td>
+            <td data-label="Для кого">Физ. лицо</td>
+            <td data-label="Стоимость">300 ₸/мес</td>
+          </tr>
+          <tr>
+            <td data-label="Услуга">Смена адреса подключения</td>
+            <td data-label="Для кого">Физ. / Юр. лицо</td>
+            <td data-label="Стоимость">7 990 ₸</td>
+          </tr>
+          <tr>
+            <td data-label="Услуга">Дополнительный VPN-канал</td>
+            <td data-label="Для кого">Юр. лицо</td>
+            <td data-label="Стоимость">от 12 000 ₸/мес</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- REQUEST FORM -->
+  <section class="request" id="request">
+    <div class="container request-inner">
+      <div class="request-text">
+        <p class="eyebrow">Подключение</p>
+        <h2>Оставьте заявку — перезвоним и подключим</h2>
+        <p class="section-sub">Специалист свяжется с вами в течение рабочего дня и уточнит детали подключения по вашему адресу.</p>
+      </div>
+
+      <form class="request-form" id="request-form">
+        <div class="field-group client-type">
+          <label class="radio-pill">
+            <input type="radio" name="client-type" value="person" checked>
+            <span>Физическое лицо</span>
+          </label>
+          <label class="radio-pill">
+            <input type="radio" name="client-type" value="business">
+            <span>Юридическое лицо</span>
+          </label>
+        </div>
+
+        <div class="field">
+          <label for="tariff-select">Тариф</label>
+          <select id="tariff-select" name="tariff" required>
+            <optgroup label="Физическое лицо" data-group="person">
+              <option>Старт (физ.)</option>
+              <option>Семейный (физ.)</option>
+              <option>Максимум (физ.)</option>
+            </optgroup>
+            <optgroup label="Юридическое лицо" data-group="business" hidden>
+              <option>Офис (юр.)</option>
+              <option>Корпоративный (юр.)</option>
+              <option>Дата-центр (юр.)</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="request-name" id="request-name-label">Имя</label>
+          <input type="text" id="request-name" name="name" placeholder="Как к вам обращаться" required>
+        </div>
+
+        <div class="field">
+          <label for="request-phone">Телефон</label>
+          <input type="tel" id="request-phone" name="phone" placeholder="+7 700 000-00-00" required>
+        </div>
+
+        <div class="field">
+          <label for="request-city">Город</label>
+          <input type="text" id="request-city" name="city" placeholder="Алматы, Астана и др." required>
+        </div>
+
+        <button type="submit" class="btn btn-accent btn-block">Отправить заявку</button>
+        <p class="form-success" id="form-success" hidden>Заявка принята! Мы перезвоним вам в течение рабочего дня.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contacts">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="#top" class="logo">SIGNAL<span class="logo-dot">.</span>KZ</a>
+      <p class="footer-note">Демонстрационный сайт телеком-оператора. Не является официальным сайтом действующей компании связи.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Поддержка</h4>
+      <p><a href="tel:+77000000000">+7 700 000-00-00</a></p>
+      <p><a href="mailto:support@signal.kz">support@signal.kz</a></p>
+      <p>Круглосуточно, без выходных</p>
+    </div>
+    <div class="footer-col">
+      <h4>Разделы</h4>
+      <p><a href="#tariffs">Тарифы</a></p>
+      <p><a href="#pricelist">Прейскурант</a></p>
+      <p><a href="#request">Оставить заявку</a></p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 SIGNAL.KZ — демонстрационный проект</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
